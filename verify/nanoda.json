@@ -1,0 +1,33 @@
+{
+    "export_file_path": "verify/NX096/out/nexus_export.ndjson",
+    "use_stdin": false,
+    "num_threads": 1,
+    "stack_size_bytes": 1073741824,
+    "permitted_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "nat_extension": true,
+    "string_extension": true,
+    "pp_declars": [
+        "NexusPit.Formula.pitStd_correct",
+        "NexusPit.Formula.readK_iff_kStd",
+        "NexusPit.Formula.representation_hardness_set",
+        "NexusPit.Formula.representation_hardness_read5"
+    ],
+    "pp_output_path": "verify/NX096/out/nanoda_pp.txt",
+    "pp_to_stdout": false,
+    "pp_options": {
+        "all": false,
+        "explicit": false,
+        "universes": false,
+        "notation": true,
+        "proofs": false,
+        "indent": 2,
+        "width": 100,
+        "decl_sep": "\n\n"
+    },
+    "print_success_message": true
+}

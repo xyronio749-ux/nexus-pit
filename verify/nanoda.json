@@ -27,7 +27,7 @@
         "proofs": false,
         "indent": 2,
         "width": 100,
-        "decl_sep": "\n\n"
+        "declar_sep": "\n\n"
     },
     "print_success_message": true
 }

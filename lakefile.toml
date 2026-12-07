@@ -1,0 +1,23 @@
+name = "NexusPit"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["NexusPit"]
+# Mathlib modül sistemi uyarısını kapatır (yalnız derleme uyarısı; ispat denetimi değil).
+# Açıkken Lake her bağımlılıkta uyarıyı iç içe tekrarlıyor, .trace dosyaları katlanarak
+# büyüyüp (Orig1.trace 757 MB) Lake yığın taşmasıyla çöküyordu.
+allowNonModules = true
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+weak.linter.style.header = false # Mathlib telif başlığı biçimi bu projede aranmıyor
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+[[lean_lib]]
+name = "NexusPit"

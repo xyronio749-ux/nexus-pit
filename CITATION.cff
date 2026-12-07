@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the preprint."
+title: "NEXUS-PIT Lean artifact"
+type: software
+license: MIT
+authors:
+  - family-names: Kurt
+    given-names: Muhammed
+preferred-citation:
+  type: report
+  title: "Deterministic White-Box Identity Testing for Read-5 Arithmetic Formulas over the Rationals"
+  authors:
+    - family-names: Kurt
+      given-names: Muhammed
+  year: 2026
+  date-published: "2026-12-03"
+  doi: 10.5281/zenodo.24785564
+  url: "https://doi.org/10.5281/zenodo.24785564"

@@ -1,0 +1,10 @@
+.lake/
+fresh-run/
+nexus-pit-run/
+*.olean
+*.ilean
+*.profraw
+*.pyc
+__pycache__/
+nexus_export.ndjson
+lean.tar.zst

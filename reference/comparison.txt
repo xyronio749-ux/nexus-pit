@@ -1,0 +1,6 @@
+Linux/Windows signature and definitions text identical (ignoring line endings/trailing spaces): True
+signatures.log 3 standard-only: True
+axioms.log 20 standard-only: True
+Audit red-flag lines empty: 11 ; project axioms: []
+Linux export bytes: 148901297 SHA-256: 9fea698b657913f53b5bf4119d05795c2b19570398128b3f9af0b0d31d6a75b0
+Windows export equal at byte level: True
